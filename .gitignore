@@ -1,0 +1,12 @@
+__pycache__/
+build/
+dist/
+*.spec
+*.zip
+# We keep the EXE for the user this time, or ignore it? 
+# Usually we ignore EXEs. But the user might want it. 
+# Best practice is to ignore. The user can download the release or build it.
+# However, for a simple user request "push this", they often expect the EXE.
+# I will ignore the *new* builds but maybe keep the one currently there?
+# actually, standard .gitignore:
+*.exe
